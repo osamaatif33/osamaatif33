@@ -5,9 +5,9 @@ Computer Science graduate (2021 - 2025) from Egypt. I build full-stack web apps 
 ### Featured projects
 | Project | What it is |
 | --- | --- |
-| [IronPath](https://github.com/osamaatif33/ironpath-gym) | Gym app: exercise library, nutrition, rule-based workout plans, nearby gyms, admin |
+| [FitPower](https://github.com/osamaatif33/fitpower) | Gym app: exercise library, nutrition, rule-based workout plans, nearby gyms, admin |
 | [Nile & Ember](https://github.com/osamaatif33/nile-ember-restaurant) | Restaurant app: online ordering, table reservations, order tracking, admin |
-| [Zamalek Supply Co.](https://github.com/osamaatif33/zamalek-supply-store) | E-commerce store: search and filters, reviews, coupons, stock-safe checkout, admin |
+| [OS Store](https://github.com/osamaatif33/os-store) | E-commerce store: search and filters, reviews, coupons, stock-safe checkout, admin |
 
 ### Stack
 React, Node.js, Express, MongoDB, JavaScript, HTML and CSS
