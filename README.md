@@ -10,6 +10,7 @@
 
 | Project | What it does | Tech | Links |
 | --- | --- | --- | --- |
+| **PayFlow** | Payment gateway integration: hosted checkout, webhooks verified by signature, an order state machine, refunds, and a sandbox gateway so the live demo runs with no account | Node.js, Express, MongoDB, Stripe Checkout, Webhooks | [Live](https://payflow-8785.onrender.com) &middot; [Code](https://github.com/osamaatif33/payflow) |
 | **CodeSync** | Google Docs for code: several people edit one file at once with live cursors, run JS or Python in the browser, shared chat | Yjs (CRDT), WebSockets, CodeMirror 6, Pyodide, React | [Live](https://codesync-995n.onrender.com) &middot; [Code](https://github.com/osamaatif33/codesync) |
 | **DocuMind** | Drop a PDF, ask in plain words, get answers with page citations. Runs fully in the browser | pdf.js, Transformers.js (MiniLM), BM25, React | [Live](https://documind-6tge.onrender.com) &middot; [Code](https://github.com/osamaatif33/documind) |
 | **BidWave** | Real-time auctions with countdowns, atomic bids and anti-sniping | React, Node, Express, MongoDB, Socket.IO | [Live](https://bidwave-k4od.onrender.com) &middot; [Code](https://github.com/osamaatif33/bidwave) |
